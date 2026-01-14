@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="xxl-job-core" />
+        <module name="minio-demo" />
+        <module name="heima-leadnews-wemedia-gateway" />
+        <module name="heima-leadnews-behavior" />
+        <module name="heima-leadnews-feign-api" />
+        <module name="heima-leadnews-article" />
+        <module name="heima-leadnews-schedule" />
+        <module name="heima-leadnews-utils" />
+        <module name="heima-leadnews-search" />
+        <module name="heima-leadnews-common" />
+        <module name="heima-leadnews-model" />
+        <module name="xxl-job-admin" />
+        <module name="xxl-job-executor-sample-springboot" />
+        <module name="heima-file-starter" />
+        <module name="freemarker-demo" />
+        <module name="heima-leadnews-wemedia" />
+        <module name="tess4j-demo" />
+        <module name="xxl-job-executor-sample-frameless" />
+        <module name="heima-leadnews-user" />
+        <module name="kafka-demo" />
+        <module name="heima-leadnews-admin" />
+        <module name="heima-leadnews-admin-gateway" />
+        <module name="task-demo" />
+        <module name="xxljob-demo" />
+        <module name="es-init" />
+        <module name="heima-leadnews-comment" />
+        <module name="heima-leadnews-app-gateway" />
+        <module name="mongo-demo" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="admin-gateway" target="1.8" />
+      <module name="admin-service" target="1.8" />
+      <module name="aliyun-oss-demo" target="1.8" />
+      <module name="aliyun-safe-demo" target="1.8" />
+      <module name="app-gateway" target="1.8" />
+      <module name="article-service" target="1.8" />
+      <module name="behavior-service" target="1.8" />
+      <module name="comment-service" target="1.8" />
+      <module name="data-sync-service" target="1.8" />
+      <module name="heima-aliyunsecurity-spring-boot-starter" target="1.8" />
+      <module name="heima-es-spring-boot-starter" target="1.8" />
+      <module name="heima-exception-spring-boot-starter" target="1.8" />
+      <module name="heima-file-spring-boot-starter" target="1.8" />
+      <module name="heima-knife4j-spring-boot-starter" target="1.8" />
+      <module name="heima-leadnews-alarm" target="1.8" />
+      <module name="heima-leadnews-apis" target="1.8" />
+      <module name="heima-leadnews-feign" target="1.8" />
+      <module name="heima-leadnews-gateways" target="1.8" />
+      <module name="heima-leadnews-seata" target="1.8" />
+      <module name="heima-leadnews-services" target="1.8" />
+      <module name="heima-schedule-spring-boot-starter" target="1.8" />
+      <module name="mongodb-test" target="1.8" />
+      <module name="search-service" target="1.8" />
+      <module name="springtask-test" target="1.8" />
+      <module name="user-service" target="1.8" />
+      <module name="wemedia-gateway" target="1.8" />
+      <module name="wemedia-service" target="1.8" />
+      <module name="xxljob-test" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="es-init" options="" />
+      <module name="freemarker-demo" options="" />
+      <module name="heima-file-starter" options="" />
+      <module name="heima-leadnews" options="" />
+      <module name="heima-leadnews-admin" options="" />
+      <module name="heima-leadnews-admin-gateway" options="" />
+      <module name="heima-leadnews-alarm" options="-parameters" />
+      <module name="heima-leadnews-apis" options="-parameters" />
+      <module name="heima-leadnews-app-gateway" options="" />
+      <module name="heima-leadnews-article" options="" />
+      <module name="heima-leadnews-basic" options="" />
+      <module name="heima-leadnews-behavior" options="" />
+      <module name="heima-leadnews-comment" options="" />
+      <module name="heima-leadnews-common" options="" />
+      <module name="heima-leadnews-feign-api" options="" />
+      <module name="heima-leadnews-gateway" options="" />
+      <module name="heima-leadnews-model" options="" />
+      <module name="heima-leadnews-schedule" options="" />
+      <module name="heima-leadnews-search" options="" />
+      <module name="heima-leadnews-seata" options="-parameters" />
+      <module name="heima-leadnews-service" options="" />
+      <module name="heima-leadnews-test" options="" />
+      <module name="heima-leadnews-user" options="" />
+      <module name="heima-leadnews-utils" options="" />
+      <module name="heima-leadnews-wemedia" options="" />
+      <module name="heima-leadnews-wemedia-gateway" options="" />
+      <module name="kafka-demo" options="" />
+      <module name="minio-demo" options="" />
+      <module name="mongo-demo" options="" />
+      <module name="task-demo" options="" />
+      <module name="tess4j-demo" options="" />
+      <module name="xxljob-demo" options="" />
+    </option>
+  </component>
+</project>
